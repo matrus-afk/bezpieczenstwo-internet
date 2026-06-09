@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bezpieczeństwo w Internecie</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #162d6b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.section h3 {
+    margin-top: 15px;
+    color: #162d6b;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    flex: 1 1 250px;
+    background: #eef4ff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #1e3a8a;
+}
+
+blockquote {
+    font-size: 1.2rem;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+    background: #eef4ff;
+    border-left: 5px solid #1e3a8a;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+table th {
+    background: #1e3a8a;
+    color: white;
+}
+
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media(max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Bezpieczeństwo w Internecie</h1>
+    <p>Jak chronić siebie i innych przed zagrożeniami online?</p>
+</header>
+
+<nav>
+    <a href="#bezpieczenstwo">Bezpieczeństwo</a>
+    <a href="#zagrozenia">Zagrożenia</a>
+    <a href="#hejt">Hejt</a>
+    <a href="#cyberprzemoc">Cyberprzemoc</a>
+    <a href="#pomoc">Pomoc</a>
+</nav>
+
+<div class="container">
+
+    <section class="section" id="bezpieczenstwo">
+        <h2>Bezpieczeństwo w Internecie</h2>
+
+        <p>
+            Internet daje ogromne możliwości nauki, komunikacji i rozrywki.
+            Należy jednak pamiętać o podstawowych zasadach bezpieczeństwa,
+            aby chronić swoje dane i prywatność.
+        </p>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Silne hasła</h3>
+                <p>Twórz trudne do odgadnięcia hasła i nie używaj tego samego hasła w wielu miejscach.</p>
+            </div>
+
+            <div class="card">
+                <h3>Ochrona danych</h3>
+                <p>Nie udostępniaj swoich danych osobowych nieznanym osobom.</p>
+            </div>
+
+            <div class="card">
+                <h3>Ostrożność</h3>
+                <p>Nie klikaj podejrzanych linków i nie pobieraj plików z nieznanych źródeł.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="zagrozenia">
+        <h2>Najczęstsze zagrożenia w Internecie</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Phishing</h3>
+                <p>Próby wyłudzenia haseł, numerów kart płatniczych lub innych danych osobowych.</p>
+            </div>
+
+            <div class="card">
+                <h3>Złośliwe oprogramowanie</h3>
+                <p>Wirusy i programy szpiegujące mogą uszkodzić komputer lub wykraść dane.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fałszywe strony</h3>
+                <p>Podszywają się pod znane serwisy i próbują wyłudzić dane logowania.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Jak stworzyć bezpieczne hasło?</h2>
+
+        <ul>
+            <li>Używaj minimum 12 znaków.</li>
+            <li>Łącz wielkie i małe litery.</li>
+            <li>Dodawaj cyfry oraz znaki specjalne.</li>
+            <li>Nie używaj swojego imienia ani daty urodzenia.</li>
+            <li>Regularnie zmieniaj hasła.</li>
+        </ul>
+    </section>
+
+    <section class="section" id="hejt">
+        <h2>Skutki hejtu w Internecie</h2>
+
+        <p>
+            Hejt to obraźliwe, agresywne lub poniżające komentarze kierowane do innych osób.
+            Może mieć bardzo negatywny wpływ na samopoczucie i zdrowie psychiczne.
+        </p>
+
+        <ul>
+            <li>Obniżenie poczucia własnej wartości.</li>
+            <li>Stres i problemy emocjonalne.</li>
+            <li>Lęk przed kontaktami społecznymi.</li>
+            <li>Problemy z nauką i koncentracją.</li>
+            <li>Poczucie osamotnienia.</li>
+        </ul>
+    </section>
+
+    <section class="section" id="cyberprzemoc">
+        <h2>Cyberprzemoc</h2>
+
+        <p>
+            Cyberprzemoc to przemoc stosowana za pomocą Internetu, mediów społecznościowych,
+            komunikatorów lub telefonów komórkowych.
+        </p>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Wyśmiewanie</h3>
+                <p>Publikowanie obraźliwych treści lub memów.</p>
+            </div>
+
+            <div class="card">
+                <h3>Groźby</h3>
+                <p>Wysyłanie wiadomości mających zastraszyć ofiarę.</p>
+            </div>
+
+            <div class="card">
+                <h3>Podszywanie się</h3>
+                <p>Tworzenie fałszywych kont w celu szkodzenia innym.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>5 zasad bezpiecznego korzystania z Internetu</h2>
+
+        <table>
+            <tr>
+                <th>Nr</th>
+                <th>Zasada</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Chroń swoje hasła.</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Nie udostępniaj danych osobowych.</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Nie otwieraj podejrzanych wiadomości.</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Aktualizuj oprogramowanie.</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Szanuj innych użytkowników Internetu.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="section" id="pomoc">
+        <h2>Gdzie szukać pomocy?</h2>
+
+        <p>
+            Jeśli jesteś ofiarą hejtu lub cyberprzemocy, nie pozostawaj z problemem sam.
+        </p>
+
+        <ul>
+            <li>Porozmawiaj z rodzicami lub opiekunami.</li>
+            <li>Skontaktuj się z nauczycielem lub pedagogiem szkolnym.</li>
+            <li>Poproś o pomoc psychologa.</li>
+            <li>Zgłoś sprawę odpowiednim służbom, jeśli sytuacja jest poważna.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Pamiętaj</h2>
+
+        <blockquote>
+            "Słowa napisane w Internecie mogą ranić tak samo jak te wypowiedziane w rzeczywistości."
+        </blockquote>
+    </section>
+
+    <section class="section">
+        <h2>FAQ - Najczęściej zadawane pytania</h2>
+
+        <h3>Czy mogę zgłosić cyberprzemoc?</h3>
+        <p>Tak. Możesz zgłosić ją administratorowi serwisu, nauczycielowi, rodzicom lub policji.</p>
+
+        <h3>Czy hejt jest szkodliwy?</h3>
+        <p>Tak. Może powodować problemy emocjonalne, stres i obniżenie samooceny.</p>
+
+        <h3>Jak chronić swoje konto?</h3>
+        <p>Używaj silnych haseł oraz uwierzytelniania dwuskładnikowego.</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 | Projekt edukacyjny - Bezpieczeństwo w Internecie. Aurelia W.</p>
+</footer>
+
+</body>
+</html>
